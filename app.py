@@ -1,4 +1,4 @@
 # app.py
-def addition(a, b):
+def euaddition(a, b):
     # Implémentation correcte
     return a + b
